@@ -10,7 +10,7 @@
 
 #### 📝 &nbsp;&nbsp;[Blog](https://ricard.blog)
 
-- [Flying to South Korea 2026](https://ricard.blog/personal/flying-to-south-korea-2026/)
+- [Taking notes: 2026 edition](https://ricard.blog/other/taking-notes-2026-edition/)
 
 #### 🎙 &nbsp;&nbsp;[Podcast - FE Coffee Break](https://frontend.coffee)
 
@@ -18,7 +18,7 @@
 
 #### 👨🏻‍💻 &nbsp;&nbsp;[Code](https://ricard.dev)
 
-- [Seniors can&#39;t speak freely?](https://ricard.dev/seniors-cant-speak-freely/)
+- [Centralizing Twemoji SVG Assets Across Multiple Hugo Sites](https://ricard.dev/centralizing-twemoji-svg-assets-across-multiple-hugo-sites/)
 
 #### 📺 &nbsp;&nbsp;[Anime reviews](https://anime.ricard.blog)
 
@@ -30,8 +30,8 @@
 
 #### 📺 &nbsp;&nbsp;[Latest watched TV Show](https://quicoto.github.io/reviews/tv-shows)
 
-- [The Ramparts of Ice 2x9](https://ricard.blog/reviews/tv-shows/the-ramparts-of-ice/2x9)
+- [Black Doves 1x3](https://ricard.blog/reviews/tv-shows/black-doves/1x3)
 
 #### ✈️ &nbsp;&nbsp;[Travel Blog](https://www.quicoto.com/)
 
-- [Día 14 – Viaje a Corea del Sur 2026](https://www.quicoto.com/dia-14-viaje-a-corea-del-sur-2026/)
+- [Día 15 – Viaje a Corea del Sur 2026](https://www.quicoto.com/dia-15-viaje-a-corea-del-sur-2026/)
