@@ -10,7 +10,7 @@
 
 #### 📝 &nbsp;&nbsp;[Blog](https://ricard.blog)
 
-- [Taking notes: 2026 edition](https://ricard.blog/other/taking-notes-2026-edition/)
+- [Leave comments, not likes](https://ricard.blog/rant/leave-comments-not-likes/)
 
 #### 🎙 &nbsp;&nbsp;[Podcast - FE Coffee Break](https://frontend.coffee)
 
@@ -30,8 +30,8 @@
 
 #### 📺 &nbsp;&nbsp;[Latest watched TV Show](https://quicoto.github.io/reviews/tv-shows)
 
-- [Black Doves 1x3](https://ricard.blog/reviews/tv-shows/black-doves/1x3)
+- [Fool Night 1x4](https://ricard.blog/reviews/tv-shows/fool-night/1x4)
 
 #### ✈️ &nbsp;&nbsp;[Travel Blog](https://www.quicoto.com/)
 
-- [Día 15 – Viaje a Corea del Sur 2026](https://www.quicoto.com/dia-15-viaje-a-corea-del-sur-2026/)
+- [Día 16 – Viaje a Corea del Sur 2026](https://www.quicoto.com/dia-16-viaje-a-corea-del-sur-2026/)
