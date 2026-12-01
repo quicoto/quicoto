@@ -26,12 +26,12 @@
 
 #### 📚 &nbsp;&nbsp;[Manga reviews](https://anime.ricard.blog)
 
-- [Here U Are](https://manga.ricard.blog/webtoon/here-u-are/)
+- [Plain Boy &amp; Prince](https://manga.ricard.blog/webtoon/plain-boy-prince/)
 
 #### 📺 &nbsp;&nbsp;[Latest watched TV Show](https://quicoto.github.io/reviews/tv-shows)
 
-- [Fool Night 1x4](https://ricard.blog/reviews/tv-shows/fool-night/1x4)
+- [Ao Ashi 2x9](https://ricard.blog/reviews/tv-shows/ao-ashi/2x9)
 
 #### ✈️ &nbsp;&nbsp;[Travel Blog](https://www.quicoto.com/)
 
-- [Día 16 – Viaje a Corea del Sur 2026](https://www.quicoto.com/dia-16-viaje-a-corea-del-sur-2026/)
+- [Día 17 – Viaje a Corea del Sur 2026](https://www.quicoto.com/dia-17-viaje-a-corea-del-sur-2026/)
