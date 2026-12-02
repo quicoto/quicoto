@@ -10,7 +10,7 @@
 
 #### 📝 &nbsp;&nbsp;[Blog](https://ricard.blog)
 
-- [Leave comments, not likes](https://ricard.blog/rant/leave-comments-not-likes/)
+- [The fountain pen community is nice](https://ricard.blog/personal/fountain-pen-community-is-nice/)
 
 #### 🎙 &nbsp;&nbsp;[Podcast - FE Coffee Break](https://frontend.coffee)
 
@@ -30,8 +30,8 @@
 
 #### 📺 &nbsp;&nbsp;[Latest watched TV Show](https://quicoto.github.io/reviews/tv-shows)
 
-- [Ao Ashi 2x9](https://ricard.blog/reviews/tv-shows/ao-ashi/2x9)
+- [Tougen Anki 2x8](https://ricard.blog/reviews/tv-shows/tougen-anki/2x8)
 
 #### ✈️ &nbsp;&nbsp;[Travel Blog](https://www.quicoto.com/)
 
-- [Día 17 – Viaje a Corea del Sur 2026](https://www.quicoto.com/dia-17-viaje-a-corea-del-sur-2026/)
+- [Día 19 – Viaje a Corea del Sur 2026](https://www.quicoto.com/dia-19-viaje-a-corea-del-sur-2026/)
