@@ -30,8 +30,8 @@
 
 #### 📺 &nbsp;&nbsp;[Latest watched TV Show](https://quicoto.github.io/reviews/tv-shows)
 
-- [Tougen Anki 2x8](https://ricard.blog/reviews/tv-shows/tougen-anki/2x8)
+- [Fool Night 1x7](https://ricard.blog/reviews/tv-shows/fool-night/1x7)
 
 #### ✈️ &nbsp;&nbsp;[Travel Blog](https://www.quicoto.com/)
 
-- [Día 19 – Viaje a Corea del Sur 2026](https://www.quicoto.com/dia-19-viaje-a-corea-del-sur-2026/)
+- [Día 20 – Viaje a Corea del Sur 2026](https://www.quicoto.com/dia-20-viaje-a-corea-del-sur-2026/)
