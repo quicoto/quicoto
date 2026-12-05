@@ -30,7 +30,7 @@
 
 #### 📺 &nbsp;&nbsp;[Latest watched TV Show](https://quicoto.github.io/reviews/tv-shows)
 
-- [Fool Night 1x7](https://ricard.blog/reviews/tv-shows/fool-night/1x7)
+- [I Will Find You 1x1](https://ricard.blog/reviews/tv-shows/i-will-find-you/1x1)
 
 #### ✈️ &nbsp;&nbsp;[Travel Blog](https://www.quicoto.com/)
 
