@@ -18,7 +18,7 @@
 
 #### 👨🏻‍💻 &nbsp;&nbsp;[Code](https://ricard.dev)
 
-- [Centralizing Twemoji SVG Assets Across Multiple Hugo Sites](https://ricard.dev/centralizing-twemoji-svg-assets-across-multiple-hugo-sites/)
+- [Creating a spell checker that runs in the browser](https://ricard.dev/creating-a-spell-checker-that-runs-in-the-browser/)
 
 #### 📺 &nbsp;&nbsp;[Anime reviews](https://anime.ricard.blog)
 
@@ -30,7 +30,7 @@
 
 #### 📺 &nbsp;&nbsp;[Latest watched TV Show](https://quicoto.github.io/reviews/tv-shows)
 
-- [I Will Find You 1x7](https://ricard.blog/reviews/tv-shows/i-will-find-you/1x7)
+- [Black Doves 2x9](https://ricard.blog/reviews/tv-shows/black-doves/2x9)
 
 #### ✈️ &nbsp;&nbsp;[Travel Blog](https://www.quicoto.com/)
 
