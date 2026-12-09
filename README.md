@@ -18,7 +18,7 @@
 
 #### 👨🏻‍💻 &nbsp;&nbsp;[Code](https://ricard.dev)
 
-- [Creating a spell checker that runs in the browser](https://ricard.dev/creating-a-spell-checker-that-runs-in-the-browser/)
+- [Mastodon 5.0 the noisiest release](https://ricard.dev/mastodon-5-0-the-noisiest-release/)
 
 #### 📺 &nbsp;&nbsp;[Anime reviews](https://anime.ricard.blog)
 
