@@ -26,11 +26,11 @@
 
 #### 📚 &nbsp;&nbsp;[Manga reviews](https://anime.ricard.blog)
 
-- [Plain Boy &amp; Prince](https://manga.ricard.blog/webtoon/plain-boy-prince/)
+- [Dragon Ball - Volume 4](https://manga.ricard.blog/reviews/dragon-ball/volume/4/)
 
 #### 📺 &nbsp;&nbsp;[Latest watched TV Show](https://quicoto.github.io/reviews/tv-shows)
 
-- [Black Doves 2x9](https://ricard.blog/reviews/tv-shows/black-doves/2x9)
+- [Ao Ashi 2x10](https://git.ricard.dev/ricard-git/reviews/src/branch/main/content/blog/tv-shows/ao-ashi/2x10/index.md)
 
 #### ✈️ &nbsp;&nbsp;[Travel Blog](https://www.quicoto.com/)
 
