@@ -30,7 +30,7 @@
 
 #### 📺 &nbsp;&nbsp;[Latest watched TV Show](https://quicoto.github.io/reviews/tv-shows)
 
-- [Ao Ashi 2x10](https://git.ricard.dev/ricard-git/reviews/src/branch/main/content/blog/tv-shows/ao-ashi/2x10/index.md)
+- [The Ramparts of Ice 2x11](https://git.ricard.dev/ricard-git/reviews/src/branch/main/content/blog/tv-shows/the-ramparts-of-ice/2x11/index.md)
 
 #### ✈️ &nbsp;&nbsp;[Travel Blog](https://www.quicoto.com/)
 
