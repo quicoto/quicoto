@@ -22,7 +22,7 @@
 
 #### 📺 &nbsp;&nbsp;[Anime reviews](https://anime.ricard.blog)
 
-- [Black Torch](https://anime.ricard.blog/reviews/black-torch/)
+- [Top 5 Anime of 2026](https://anime.ricard.blog/reviews/top-5-anime-2026/)
 
 #### 📚 &nbsp;&nbsp;[Manga reviews](https://anime.ricard.blog)
 
@@ -30,7 +30,7 @@
 
 #### 📺 &nbsp;&nbsp;[Latest watched TV Show](https://quicoto.github.io/reviews/tv-shows)
 
-- [The Ramparts of Ice 2x11](https://git.ricard.dev/ricard-git/reviews/src/branch/main/content/blog/tv-shows/the-ramparts-of-ice/2x11/index.md)
+- [Tougen Anki 2x10](https://git.ricard.dev/ricard-git/reviews/src/branch/main/content/blog/tv-shows/tougen-anki/2x10/index.md)
 
 #### ✈️ &nbsp;&nbsp;[Travel Blog](https://www.quicoto.com/)
 
