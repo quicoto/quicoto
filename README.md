@@ -22,7 +22,7 @@
 
 #### 📺 &nbsp;&nbsp;[Anime reviews](https://anime.ricard.blog)
 
-- [Top 5 Anime of 2026](https://anime.ricard.blog/reviews/top-5-anime-2026/)
+- [Fool Night](https://anime.ricard.blog/reviews/fool-night/)
 
 #### 📚 &nbsp;&nbsp;[Manga reviews](https://anime.ricard.blog)
 
