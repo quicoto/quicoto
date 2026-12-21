@@ -22,7 +22,7 @@
 
 #### 📺 &nbsp;&nbsp;[Anime reviews](https://anime.ricard.blog)
 
-- [Fool Night](https://anime.ricard.blog/reviews/fool-night/)
+- [Ao Ashi (Season 2)](https://anime.ricard.blog/reviews/ao-ashi-season-2/)
 
 #### 📚 &nbsp;&nbsp;[Manga reviews](https://anime.ricard.blog)
 
@@ -30,7 +30,7 @@
 
 #### 📺 &nbsp;&nbsp;[Latest watched TV Show](https://quicoto.github.io/reviews/tv-shows)
 
-- [Tougen Anki 2x10](https://git.ricard.dev/ricard-git/reviews/src/branch/main/content/blog/tv-shows/tougen-anki/2x10/index.md)
+- [Ao Ashi 2x12](https://git.ricard.dev/ricard-git/reviews/src/branch/main/content/blog/tv-shows/ao-ashi/2x12/index.md)
 
 #### ✈️ &nbsp;&nbsp;[Travel Blog](https://www.quicoto.com/)
 
