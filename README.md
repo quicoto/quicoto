@@ -10,7 +10,7 @@
 
 #### 📝 &nbsp;&nbsp;[Blog](https://ricard.blog)
 
-- [The fountain pen community is nice](https://ricard.blog/personal/fountain-pen-community-is-nice/)
+- [We can live with less stuff](https://ricard.blog/personal/we-can-live-with-less-stuff/)
 
 #### 🎙 &nbsp;&nbsp;[Podcast - FE Coffee Break](https://frontend.coffee)
 
@@ -18,7 +18,7 @@
 
 #### 👨🏻‍💻 &nbsp;&nbsp;[Code](https://ricard.dev)
 
-- [Mastodon 5.0 the noisiest release](https://ricard.dev/mastodon-5-0-the-noisiest-release/)
+- [Archiving Mastodon links into Linkding bookmarks](https://ricard.dev/archiving-mastodon-links-into-linkding-bookmarks/)
 
 #### 📺 &nbsp;&nbsp;[Anime reviews](https://anime.ricard.blog)
 
