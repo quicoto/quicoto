@@ -10,7 +10,7 @@
 
 #### 📝 &nbsp;&nbsp;[Blog](https://ricard.blog)
 
-- [We can live with less stuff](https://ricard.blog/personal/we-can-live-with-less-stuff/)
+- [Search results are getting worse (conspiracy)](https://ricard.blog/rant/search-results-are-getting-worse-conspiracy/)
 
 #### 🎙 &nbsp;&nbsp;[Podcast - FE Coffee Break](https://frontend.coffee)
 
@@ -30,7 +30,7 @@
 
 #### 📺 &nbsp;&nbsp;[Latest watched TV Show](https://quicoto.github.io/reviews/tv-shows)
 
-- [Ao Ashi 2x12](https://git.ricard.dev/ricard-git/reviews/src/branch/main/content/blog/tv-shows/ao-ashi/2x12/index.md)
+- [Kusuriya no Hitorigoto 1x58](https://git.ricard.dev/ricard-git/reviews/src/branch/main/content/blog/tv-shows/kusuriya-no-hitorigoto/1x58/index.md)
 
 #### ✈️ &nbsp;&nbsp;[Travel Blog](https://www.quicoto.com/)
 
