@@ -22,15 +22,15 @@
 
 #### 📺 &nbsp;&nbsp;[Anime reviews](https://anime.ricard.blog)
 
-- [Ao Ashi (Season 2)](https://anime.ricard.blog/reviews/ao-ashi-season-2/)
+- [The Apothecary Diaries (Season 3)](https://anime.ricard.blog/reviews/the-apothecary-diaries-season-3/)
 
 #### 📚 &nbsp;&nbsp;[Manga reviews](https://anime.ricard.blog)
 
-- [Dragon Ball - Volume 4](https://manga.ricard.blog/reviews/dragon-ball/volume/4/)
+- [Naruto - Volume 43](https://manga.ricard.blog/reviews/naruto/volume/43/)
 
 #### 📺 &nbsp;&nbsp;[Latest watched TV Show](https://quicoto.github.io/reviews/tv-shows)
 
-- [Kusuriya no Hitorigoto 1x58](https://git.ricard.dev/ricard-git/reviews/src/branch/main/content/blog/tv-shows/kusuriya-no-hitorigoto/1x58/index.md)
+- [Tougen Anki 2x11](https://git.ricard.dev/ricard-git/reviews/src/branch/main/content/blog/tv-shows/tougen-anki/2x11/index.md)
 
 #### ✈️ &nbsp;&nbsp;[Travel Blog](https://www.quicoto.com/)
 
