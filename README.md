@@ -30,7 +30,7 @@
 
 #### 📺 &nbsp;&nbsp;[Latest watched TV Show](https://quicoto.github.io/reviews/tv-shows)
 
-- [Tougen Anki 2x11](https://git.ricard.dev/ricard-git/reviews/src/branch/main/content/blog/tv-shows/tougen-anki/2x11/index.md)
+- [The Ramparts of Ice 2x13](https://git.ricard.dev/ricard-git/reviews/src/branch/main/content/blog/tv-shows/the-ramparts-of-ice/2x13/index.md)
 
 #### ✈️ &nbsp;&nbsp;[Travel Blog](https://www.quicoto.com/)
 
