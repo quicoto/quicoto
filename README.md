@@ -22,7 +22,7 @@
 
 #### 📺 &nbsp;&nbsp;[Anime reviews](https://anime.ricard.blog)
 
-- [The Apothecary Diaries (Season 3)](https://anime.ricard.blog/reviews/the-apothecary-diaries-season-3/)
+- [Tougen Anki (Season 2, part 1)](https://anime.ricard.blog/reviews/tougen-anki-season-2-part-1/)
 
 #### 📚 &nbsp;&nbsp;[Manga reviews](https://anime.ricard.blog)
 
